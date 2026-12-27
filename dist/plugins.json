@@ -47,11 +47,6 @@
       "version": "0.0.1"
     },
     {
-      "name": "Youtube",
-      "url": "https://gitee.com/maotoumao/MusicFreePlugins/raw/v0.1/dist/youtube/index.js",
-      "version": "0.0.1"
-    },
-    {
       "name": "bilibili",
       "url": "https://gitee.com/maotoumao/MusicFreePlugins/raw/v0.1/dist/bilibili/index.js",
       "version": "0.2.3"
@@ -85,11 +80,6 @@
       "name": "mg",
       "url": "https://13413.kstore.vip/yuanli/xiaomi.js",
       "version": "1.2.1"
-    },
-    {
-      "name": "歌曲宝",
-      "url": "https://gitee.com/kevinr/tvbox/raw/master/musicfree/plugins/gequbao.js",
-      "version": "0.0.7"
     },
     {
       "name": "书音FM",
@@ -147,11 +137,6 @@
       "version": "0.1.20"
     },
     {
-      "name": "酷狗",
-      "url": "https://gitee.com/kevinr/tvbox/raw/master/musicfree/plugins/kugou.js",
-      "version": "0.1.4"
-    },
-    {
       "name": "全民K歌",
       "url": "http://adad23u.appinstall.life/dist/qmkg/index.js",
       "version": "0.1.0"
@@ -175,11 +160,6 @@
       "name": "酷我音乐",
       "url": "http://51.195.241.253:8080/https://raw.githubusercontent.com/ThomasBy2025/musicfree/refs/heads/main/plugins/kw.js",
       "version": "2025.09.16"
-    },
-    {
-      "name": "汽水音乐",
-      "url": "https://gitee.com/hongmengv5/musicfree/raw/master/qishui.js",
-      "version": "0.1.5"
     },
     {
       "name": "GitCode",
